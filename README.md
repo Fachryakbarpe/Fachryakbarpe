@@ -76,3 +76,77 @@
     <img src="https://streak-stats.demolab.com/?user=Fachryakbarpe&hide_border=true&background=0d1117&ring=C18652&fire=C18652&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" height="165" />
   </p>
 
+<!-- FEATURED PROJECTS -->
+<div align="center">
+  <h3>✦ Featured Projects</h3>
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🍞 Mang Dindin Bakery</h4>
+      <p align="center">
+        <i>Full-Stack Web Application (Capstone Project)</i><br/>
+        A full-stack bakery ordering and management web app built with refactored ES Modules backend architecture.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/firdhausranggaa/Mang-Dindin-Bakery.git"><b>View Repository →</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">💼 Openjob API v1</h4>
+      <p align="center">
+        <i>Scalable Backend REST API</i><br/>
+        Job portal backend service featuring JWT auth, caching, message queuing, and automated data validation.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/Fachryakbarpe/Openjob-api-v1.git"><b>View Repository →</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">📝 Notes App Full Stack</h4>
+      <p align="center">
+        <i>Bilingual Personal Notes SPA & API</i><br/>
+        React SPA with Dark/Light mode & localization connected to a RESTful API deployed on AWS EC2 & RDS.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/Fachryakbarpe/notes-app-back-end.git"><b>View Repository →</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">📚 Bookshelf RESTful API</h4>
+      <p align="center">
+        <i>Node.js & Express Backend Service</i><br/>
+        Clean CRUD REST API for book inventory management, passing all automated Postman integration tests.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/Fachryakbarpe"><b>View Repository →</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
