@@ -76,6 +76,8 @@
     <img src="https://streak-stats.demolab.com/?user=Fachryakbarpe&hide_border=true&background=0d1117&ring=C18652&fire=C18652&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" height="165" />
   </p>
 
+---
+
 <!-- FEATURED PROJECTS -->
 <div align="center">
   <h3>✦ Featured Projects</h3>
@@ -149,4 +151,25 @@
 </table>
 
 ---
+<!-- LET'S CONNECT & FOOTER -->
+<h3>✦ Let's Connect</h3>
+
+<p>
+  Feel free to reach out or connect with me through the platforms below! Always open to discussing web development, backend architecture, or project collaborations.
+</p>
+
+<br/>
+
+<p>
+  <a href="https://www.linkedin.com/in/fachryedies/">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=C18652" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/ediesthiaa_/">
+    <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=C18652" alt="Instagram"/>
+  </a>
+  <a href="mailto:fachryakbarpe@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=C18652" alt="Email"/>
+  </a>
+</p>
+
 
